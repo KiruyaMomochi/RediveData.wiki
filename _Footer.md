@@ -1,0 +1,1 @@
+None of the wiki, the repo, the tool, nor the repo owner is affiliated with, or sponsored or authorized by, Unity Technologies, Cygames, So-net or its affiliates.
