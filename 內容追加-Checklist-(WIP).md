@@ -8,6 +8,24 @@
   - 羈絆Rank表演1 到 羈絆Rank表演7 或 羈絆Rank表演4
 - `chara_identity` 新增角色的身份 id
   - 所以這啥？**TODO**
+- `chara_story_status` 新增角色劇情狀態資料
+  - 從第 2 話開始，到最終可用之章節
+  - 同時需要更新同名角色的 `chara_id_*`
+- `emblem_data` 新增角色稱號
+  - `description_mission_id` 對應於 `emblem_mission_data` 中
+  - 有三個稱號，分別為一星、三星與五星稱號
+    一星稱號名稱為角色名稱，三星稱號名稱為 與{角色名稱}的羈絆
+- `emblem_mission_data` 新增角色稱號所對應之任務
+  - 有三個任務，分別為一星、三星與五星任務
+    - 一星任務為 `讓{角色}成為夥伴`, 0, 0, 1
+    - 三星任務為 `將{角色}升到★3`, 0, 0, 3
+    - 五星任務為 `將{角色}升到★5`, 0, 0, 5
+  - `mission_condition=6011`, `condition_value_1={id}01`, `system_id=501`
+- `emblem_mission_reward_data` 中增加任務獎勵
+  - 每個出現在 `emblem_mission_data` 中的新任務都應有對應獎勵
+  - 一星、三星和五星任務均有 `15`(稱號) 類型獎勵一個
+  - 五星任務另有 `8`, `91002` (寶石) 類型獎勵一個
+- `skill_action` 增加角色技能行為
 
 ## 當新轉蛋 {id} 追加時
 - 在 `banner` 新增轉蛋
