@@ -1,0 +1,1 @@
+- 陸版聖誕千歌疑似出現新解放動畫 [FB Group](https://www.facebook.com/groups/PCRTC/permalink/3599222496830605/)，別的版本都沒有
