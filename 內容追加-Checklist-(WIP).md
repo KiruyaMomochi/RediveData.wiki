@@ -28,6 +28,7 @@
 - `skill_action` 增加角色技能行為
   - 需要注意技能描述，以前錯過
 - `voice_group` 增加新角色和其他角色的互動語音
+  - `voice_group_chara` 根據 `voice_group` 添加對應 `group_unit_id`
 
 ## 當新轉蛋 {id} 追加時
 - 在 `banner` 新增轉蛋
