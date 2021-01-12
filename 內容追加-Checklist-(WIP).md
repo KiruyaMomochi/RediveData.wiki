@@ -32,6 +32,16 @@
 
 ## 當新轉蛋 {id} 追加時
 - 在 `banner` 新增轉蛋
+- `gacha_data` 添加轉蛋資料
+  - `10000-` 一般轉蛋 
+  - `20000-` 白金轉蛋
+  - `30000-` 獎勵轉蛋
+  - `70000-` ★3確定白金轉蛋
+- `gacha_exchange_lineup` 增加角色交換資料
+
+## 當新的「登入獎勵」追加時
+- `login_bonus_data` 增加登入獎勵資料
+- `login_bonus_detail` 增加每日獎勵的詳細資料
 
 ## 當新活動 {id} 追加時
 - 在 `campaign_schedule` 新增活動
