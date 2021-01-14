@@ -47,5 +47,27 @@
 ## 當新活動 {id} 追加時
 - 在 `campaign_schedule` 新增活動
 
-## 六星才能開花
+## {id} 六星才能開花時
+
 - `album_production_list` 增加才能開花演出和新的羈絆 Rank 表演
+- `chara_story_status` 增加角色劇情對其數值的提升
+- `emblem_data` 追加六星稱號
+- `emblem_data` 追加六星任務
+- `emblem_mission_reward_data` 追加六星任務所對應的獎勵
+- `enemy_parameter` 增加敵人資料
+- `enemy_reward_data` 增加擊敗敵人獲得的獎勵
+
+## 當活動復刻時
+
+### 信賴度
+
+- 更新或追加 `dear_chara` 中的活動 id
+- 更新或追加 `dear_setting` 中的活動 id
+- 更新或追加 `dear_story_data` 中的活動 id
+- 更新或追加 `event_story_data` 中的活動 id
+
+## 當等級上限解放時
+
+- `clan_invite_group` 追加新等級的選項
+- `experience_team` 增加新主角等級所對應的總經驗值、最大體力、體力超出上限、體力回復數
+- `experience_unit` 增加新等級對應的總經驗值
