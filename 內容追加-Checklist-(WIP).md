@@ -1,5 +1,3 @@
-> ref: https://github.com/KiruyaMomochi/RediveData/commit/b3093b1c830309e665cae0fb2b89ff5ff6be9399#diff-c17a4efd811a6e931324317bde6efa0d77843f7184ca07f6609ef70a6c0002db
-
 ## 當新角色 {id} 追加時
 - `actual_unit_background` 新增現實角色的背景
   - `unit_id` 為 {id}3{1,2}
