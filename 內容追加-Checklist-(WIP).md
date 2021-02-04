@@ -29,6 +29,8 @@
   - `voice_group_chara` 根據 `voice_group` 添加對應 `group_unit_id`
 - `unit_rarity`
 - `unit_skill_data`
+- `unit_data`
+- `unit_profile`
 
 ## 當新轉蛋 {id} 追加時
 - 在 `banner` 新增轉蛋
@@ -40,7 +42,6 @@
   - `70000-` ★3確定白金轉蛋
 - `gacha_exchange_lineup` 增加角色交換資料
 - 如果是獎勵轉蛋，向 `prizegacha_data` 中寫入數據
-- `unit_data`
 - `unit_introduction` ???
 
 ## 當新的「登入獎勵」追加時
